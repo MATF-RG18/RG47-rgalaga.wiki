@@ -7,3 +7,5 @@ Cilj je da se skupi što više poena i pređe što više nivoa uništavanjem nep
 ***
 
 ### Spisak izveštaja:
+
+* [Izveštaj 1](https://github.com/MATF-RG18/RG47-rgalaga/wiki/Izve%C5%A1taj-1)
