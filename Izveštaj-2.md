@@ -3,7 +3,7 @@
 * Postavljena skica igrača na scenu i registrovanje pokreta levo/desno na tastere A/D.
 * Restrukturisanje koda, razdvajanje koda iz main.c na više fajlova u jasne celine.
 
-![](https://github.com/MATF-RG18/RG47-rgalaga/blob/master/img/rgalaga_02.png)
+![rgalaga_02](https://github.com/MATF-RG18/RG47-rgalaga/blob/master/screenshots/rgalaga_02.png)
 
 **Do sledećeg izveštaja će biti rađeno na sledećim funkcionalnostima:**
 * Usložnjavanje izgleda svemirske letelice igrača.
