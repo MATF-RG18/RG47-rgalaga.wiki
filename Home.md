@@ -12,3 +12,4 @@ Cilj je da se skupi što više poena i pređe što više nivoa uništavanjem nep
 * [Izveštaj 2](https://github.com/MATF-RG18/RG47-rgalaga/wiki/Izve%C5%A1taj-2)
 * [Izveštaj 3](https://github.com/MATF-RG18/RG47-rgalaga/wiki/Izve%C5%A1taj-3)
 * [Izveštaj 4](https://github.com/MATF-RG18/RG47-rgalaga/wiki/Izve%C5%A1taj-4)
+* [Izveštaj 5](https://github.com/MATF-RG18/RG47-rgalaga/wiki/Izve%C5%A1taj-5)
