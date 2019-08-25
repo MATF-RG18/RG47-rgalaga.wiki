@@ -16,4 +16,6 @@
 * Dodavanje raznih karakteristika, skupa novih akcija i specifičnosti za određenu protivničku letelicu.
 * Praćenje skora igrača je ubačeno, međutim bez prikazivanja korisniku. Pružanje te informacije je još jedna mogućnost za unapređenje.
 * Power-ups (ubrzavanje letelice, novi život, rafalno pucanje,...)
+* Učitavanje statičkih verzija biblioteka (tokom razvoja je bilo korisno imati kôd biblioteka, pa je uglavnom korišćena nebildovana verzija).
+* Dodatno optimizovati teksture, iako je tome već bila posvećena pažnja.
 * ...
