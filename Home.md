@@ -23,5 +23,8 @@ Cilj je da se pređe što više nivoa uništavanjem neprijateljskih svemirskih l
 * Biblioteka koja olakšava rad sa matematičkim strukturama: _[glm](https://glm.g-truc.net/0.9.9/index.html)_
 * Biblioteka koja olakšava rad sa slikama: _[stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)_
 * Biblioteka koja omogućava rad sa zvukom: _[IrrKlang](https://www.ambiera.com/irrklang/)_
+* Slike su preuzimane sa sajta: _[Unsplash](https://unsplash.com/)_.
+* Alat koji je korišćen za njihovu izmenu da izgledaju prirodnije u datom okruženju: _[LunaPic](https://www199.lunapic.com/editor/)_. Korišćen je filter: Cartoon (_Effects -> Cartoon_).
+* Alat koji je korišćen za kompresiju slika: _[TinyPNG](https://tinypng.com/)_.
 
 **NAPOMENA: Promena arhitekture celokupnog projekta je rađena nakon odgledanih tutorijala o osnovama OpenGL-a sa sledećeg linka: [TheChernoProject - OpenGL](https://www.youtube.com/playlist?list=PLlrATfBNZ98foTJPJ_Ev03o2oq3-GGOS2). Osnove projekta pisane su po uzoru na isti. Takođe, praćene su i preporuke i pisani delovi kôda po uzoru na materijale sa sledećeg linka: [Learn OpenGL](https://learnopengl.com/).**
